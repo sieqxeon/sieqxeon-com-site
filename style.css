@@ -6,8 +6,8 @@
   --color-border: #e3e5e8;
   --color-accent: #2f6fed;
   --color-accent-dark: #1f4fb0;
-  --color-badge-live: #1e8e5a;
-  --color-badge-soon: #b26a00;
+  --color-badge-live: #1a7a4d;
+  --color-badge-soon: #9e5e00;
   --color-card-shadow: rgba(28, 31, 36, 0.08);
   --max-width: 880px;
   --radius: 14px;
@@ -34,6 +34,25 @@
 
 * {
   box-sizing: border-box;
+}
+
+.skip-link {
+  position: absolute;
+  top: -48px;
+  left: 12px;
+  z-index: 1000;
+  background: var(--color-accent);
+  color: #fff;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: top 0.15s ease;
+}
+
+.skip-link:focus {
+  top: 12px;
+  text-decoration: none;
 }
 
 html {
