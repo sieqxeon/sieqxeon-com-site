@@ -9,6 +9,8 @@
   --color-badge-live: #1a7a4d;
   --color-badge-soon: #9e5e00;
   --color-card-shadow: rgba(28, 31, 36, 0.08);
+  --color-btn-bg: #1f4fb0;
+  --color-btn-bg-hover: #17397e;
   --max-width: 880px;
   --radius: 14px;
 }
@@ -133,7 +135,7 @@ nav.site-nav a:hover {
 
 .btn-primary {
   display: inline-block;
-  background: var(--color-accent);
+  background: var(--color-btn-bg);
   color: #fff;
   font-weight: 600;
   font-size: 0.92rem;
@@ -143,7 +145,7 @@ nav.site-nav a:hover {
 }
 
 .btn-primary:hover {
-  background: var(--color-accent-dark);
+  background: var(--color-btn-bg-hover);
   text-decoration: none;
   transform: translateY(-1px);
 }
